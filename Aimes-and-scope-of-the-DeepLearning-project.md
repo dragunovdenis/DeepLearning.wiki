@@ -1,4 +1,4 @@
-As it was pointed out by **Michael Nielsen** in his book [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com)
+As it was pointed out by **Michael Nielsen** in his book [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com):
 
 _In many parts of science – especially those parts that deal with simple phenomena – it’s_
 _possible to obtain very solid, very reliable evidence for quite general hypotheses. But in_
