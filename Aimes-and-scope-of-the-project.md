@@ -13,6 +13,5 @@ This project, which was mostly inspired by the book of **Michael Nielsen**, is p
 
 Let's see how far we can get!
 
-Best Regards,
 
 Denys Dragunov
