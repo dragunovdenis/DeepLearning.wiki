@@ -8,8 +8,8 @@ _difficult to establish reliable general statements. Understanding neural networ
 _generality is a problem that, like quantum foundations, tests the limits of the human mind._
 
 This project, which was mostly inspired by the book of **Michael Nielsen**, is pursuing two main goals: 
-1. to provide an open source C++ framework for developing and experimenting with neural network-based algorithms;
-2. to become a high performance open source C++ library of the machine learning-related algorithms.
+1. provide an open source C++ framework for developing and experimenting with neural network-based algorithms;
+2. as a result of achieving the first goal, develop a high performance open source C++ library of machine learning algorithms.
 
 Let's see how far we can get!
 
