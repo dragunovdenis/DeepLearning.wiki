@@ -1,1 +1,3 @@
-Welcome to the DeepLearning wiki!
+Content
+###  [Aimes and scope](https://github.com/dragunovdenis/DeepLearning/wiki/Aimes-and-scope-of-the-project)
+
