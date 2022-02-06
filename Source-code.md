@@ -1,0 +1,3 @@
+At the moment the code base of the project is represented by a single Visual Studio (2019) solution, **DeepLearning**, containing two VS projects: **DeepLearning** and **DeepLearningTest**. The former project is supposed to contain code of the actual machine learning-related algorithms whereas the latter one is focused on the testing of the algorithms (via VSTest framework).
+
+All the functions, classes and methods has rather comprehensive summary sections. Most of the methods/components have dedicated test suites in the testing project, which, besides the obvious validation/verification purposes, provide examples of how the corresponding functionality is supposed to be invoked. 
