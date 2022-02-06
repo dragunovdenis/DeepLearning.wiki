@@ -9,7 +9,7 @@ _generality is a problem that, like quantum foundations, tests the limits of the
 
 This project, which was mostly inspired by the book of **Michael Nielsen**, is pursuing two main goals: 
 1. to provide an open source C++ framework for developing and experimenting with neural network-based algorithms;
-2. to become a high performance open source C++ library of machine learning algorithms.
+2. to become a high performance open source C++ library of the machine learning-related algorithms.
 
 Let's see how far we can get!
 
