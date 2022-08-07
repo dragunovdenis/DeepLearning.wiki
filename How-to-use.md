@@ -19,5 +19,7 @@ The net itself is represented with a class `Net` (see Net.h).
 ## NLayer
 
 A fully connected layer. To instantiate it we need to provide 3 pieces of information: a number of input neurons; a number of output neurons and the type of activation function to use. For example this line of code
+
 `NLayer(100, 10, ActivationFunctionId::SIGMOID)`
-constructs a fully connected neural layer with 100 input neurons and 10 output neurons, using "sigmoid" as its activation function.
+
+constructs a fully connected neural layer with 100 input neurons and 10 output neurons, using "sigmoid" as its activation function. Bu default, weight and biases of the layer will be initialized by uniformly distributed pseudo-random floating point values from [-1, 1]. The constructor also provides 3 default parameters allowing more custom initialization. Besides "sigmoid" activation, one can use "hyperbolic tangens" (`ActivationFunctionId::TANH`), "linear rectifier" (`ActivationFunctionId::RELU`) and  "soft-max" (`ActivationFunctionId::SOFTMAX`) activation functions (see ActivationFunction.h for details).
