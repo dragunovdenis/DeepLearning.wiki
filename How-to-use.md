@@ -9,7 +9,15 @@ All the functions, classes and methods have rather comprehensive summary section
 
 # How to build a neural net
 
-Currently there are 3 classes that represent 3 types of layers that the one can use to build a neural net:
+Currently there are 3 classes that represent 3 types of layers that one can use to build a neural net:
 1. `NLayer` (see NLayer.h) - a fully connected neural layer;
 2. `CLayer` (see CLayer.h) - a convolution neural layer;
 3. `PLayer` (see PLayer.h) - a "pooling" layer.
+
+The net itself is represented with a class `Net` (see Net.h).
+
+## NLayer
+
+A fully connected layer. To instantiate it we need to provide 3 pieces of information: a number of input neurons; a number of output neurons and the type of activation function to use. For example this line of code
+`NLayer(100, 10, ActivationFunctionId::SIGMOID)`
+constructs a fully connected neural layer with 100 input neurons and 10 output neurons, using "sigmoid" as its activation function.
