@@ -43,21 +43,7 @@ In the current implementation a "pool" layer allows one to do "min", "max" or "a
 
 The following lines of code below:
 
-`Net net;`
-
-` Index3d size_in_next = {1, 28, 28};`
-
-` size_in_next = net.append_layer<CLayer>(size_in_next, Index2d{ 5 }, 20, ActivationFunctionId::RELU);`
-
- `size_in_next = net.append_layer<PLayer>(size_in_next, Index2d{ 2 }, PoolTypeId::MAX);`
-
- `size_in_next = net.append_layer<CLayer>(size_in_next, Index2d{ 5 }, 40, ActivationFunctionId::RELU);`
-
- `size_in_next = net.append_layer<PLayer>(size_in_next, Index2d{ 2 }, PoolTypeId::MAX);`
-
- `size_in_next = net.append_layer<NLayer>(size_in_next.coord_prod(), 100, ActivationFunctionId::RELU);`
-
- `size_in_next = net.append_layer<NLayer>(size_in_next.coord_prod(), 10, ActivationFunctionId::SOFTMAX);`
+![image](https://user-images.githubusercontent.com/4552159/183988606-72a37e6d-02d2-4137-989a-089061154717.png)
 
 instantiate a neural network consisting of 6 layers, which (in terms of architecture) coincide this neural net
 
