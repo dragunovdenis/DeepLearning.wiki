@@ -28,9 +28,15 @@ constructs a fully connected neural layer with 100 input neurons and 10 output n
 
 ## CLayer
 
-A convolution neural layer. To instantiate this layer type one should provide the input data (image) size (3d --- number of channels, height, width),
+A convolution neural layer. To instantiate this type of a layer one should provide the input data (image) size (3d --- number of channels, height, width),
 filter window size (2d --- height, width), number of filters to use (defines number of channels in the output of the layer) and type of activation function to use. For example, the following line of code
 
 `CLayer({1,28,28}, {5,5}, 20, ActivationFunctionId::RELU)`
 
 instantiates a convolution neural layer that takes a single channel image of size 28x28 as its input, uses 20 filters (convolution kernels) of size 1x5x5 which implies that its output will have size 20x24x24. Optionally one can specify "paddings" and "strides" used during the convolution as a couple of default parameters of the constructor.
+
+## PLayer
+
+In the current implementation a "pool" layer allows one to do "min", "max" or "average" pooling operation. To instantiate it, one should specify 3 parameters: 3d size of the input data (image), 2d size of the "pool" window (will be applied to each channel of the input data) and the "pool type" identifier (PoolTypeId::MAX, PoolTypeId::MIN, PoolTypeId::AVERAGE).
+
+``
