@@ -59,4 +59,18 @@ The following lines of code below:
 
  `size_in_next = net.append_layer<NLayer>(size_in_next.coord_prod(), 10, ActivationFunctionId::SOFTMAX);`
 
-instantiate a neural network consisting of 6 layers, which coincide with 
+instantiate a neural network consisting of 6 layers, which (in terms of architecture) coincide this neural net
+
+net = Network([
+        ConvPoolLayer(image_shape=(mini_batch_size, 1, 28, 28), 
+                      filter_shape=(20, 1, 5, 5), 
+                      poolsize=(2, 2), 
+                      activation_fn=ReLU),
+        ConvPoolLayer(image_shape=(mini_batch_size, 20, 12, 12), 
+                      filter_shape=(40, 20, 5, 5), 
+                      poolsize=(2, 2), 
+                      activation_fn=ReLU),
+        FullyConnectedLayer(n_in=40*4*4, n_out=100, activation_fn=ReLU),
+        SoftmaxLayer(n_in=100, n_out=10)], mini_batch_size)
+
+from Chapter 6  
