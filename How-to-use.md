@@ -64,4 +64,6 @@ instantiate a neural network consisting of 6 layers, which (in terms of architec
 ![image](https://user-images.githubusercontent.com/4552159/183977448-2a21fbcf-4963-4ffa-ba3b-7e2bc97de9cf.png)
 
         
-from [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com) (Chapter 6).  
+from [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com) (Chapter 6). 
+
+Once instantiated, the net can be trained, by calling its method `net.learn(...)` and then used for predictions by calling `net.act(...)`.
