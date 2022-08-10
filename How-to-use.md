@@ -45,9 +45,9 @@ The following lines of code below:
 
 `Net net;`
 
- `Index3d size_in_next = {1, 28, 28};`
+` Index3d size_in_next = {1, 28, 28};`
 
- `size_in_next = net.append_layer<CLayer>(size_in_next, Index2d{ 5 }, 20, ActivationFunctionId::RELU);`
+` size_in_next = net.append_layer<CLayer>(size_in_next, Index2d{ 5 }, 20, ActivationFunctionId::RELU);`
 
  `size_in_next = net.append_layer<PLayer>(size_in_next, Index2d{ 2 }, PoolTypeId::MAX);`
 
