@@ -68,15 +68,10 @@ There is an option to serialize the neural network's architecture in a script fo
 the architecture of the network introduced above will be saved to the given text file with the following text inside:
 
 `CONV;{1, 28, 28}{5, 5};20;RELU;{0, 0, 0}{1, 1, 1}`
-
 `PULL;{}{2, 2};MAX`
-
 `CONV;{}{5, 5};40;RELU;{0, 0, 0}{1, 1, 1}`
-
 `PULL;{}{2, 2};MAX`
-
 `FULL;{}{1, 1, 100};RELU`
-
 `FULL;{}{1, 1, 10};SOFTMAX`
 
 
