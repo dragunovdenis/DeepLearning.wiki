@@ -20,7 +20,7 @@ The net itself is represented with a class `Net` (see Net.h).
 
 ## NLayer
 
-A fully connected layer. To instantiate it we need to provide 3 pieces of information: a number of input neurons; a number of output neurons and the type of activation function to use. For example this line of code
+A fully connected layer. To instantiate it we need to provide 3 pieces of information: a number of input neurons; a number of output neurons and the type of activation function to use. For example, this line of code
 
 `NLayer(100, 10, ActivationFunctionId::SIGMOID)`
 
@@ -28,4 +28,9 @@ constructs a fully connected neural layer with 100 input neurons and 10 output n
 
 ## CLayer
 
-A convolution neural layer. 
+A convolution neural layer. To instantiate this layer type one should provide the input data (image) size (3d --- number of channels, height, width),
+filter window size (2d --- height, width), number of filters to use (defines number of channels in the output of the layer) and type of activation function to use. For example, the following line of code
+
+`CLayer({1,28,28}, {5,5}, 20, ActivationFunctionId::RELU)`
+
+instantiates a convolution neural layer that takes a single channel image of size 28x28 as its input, uses 20 filters (convolution kernels) of size 1x5x5 which implies that its output will have size 20x12x12. 
