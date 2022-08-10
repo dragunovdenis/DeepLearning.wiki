@@ -23,3 +23,7 @@ A fully connected layer. To instantiate it we need to provide 3 pieces of inform
 `NLayer(100, 10, ActivationFunctionId::SIGMOID)`
 
 constructs a fully connected neural layer with 100 input neurons and 10 output neurons, using "sigmoid" as its activation function. Bu default, weight and biases of the layer are initialized by uniformly distributed pseudo-random floating point values from [-1, 1]. The constructor also provides 3 default parameters allowing more customized initialization. Besides "sigmoid" activation, one can use "hyperbolic tangent" (`ActivationFunctionId::TANH`), "linear rectifier" (`ActivationFunctionId::RELU`) and  "soft-max" (`ActivationFunctionId::SOFTMAX`) activation functions (see ActivationFunction.h for details).
+
+##CLayer
+
+A convolution neural layer. 
