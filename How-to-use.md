@@ -33,4 +33,4 @@ filter window size (2d --- height, width), number of filters to use (defines num
 
 `CLayer({1,28,28}, {5,5}, 20, ActivationFunctionId::RELU)`
 
-instantiates a convolution neural layer that takes a single channel image of size 28x28 as its input, uses 20 filters (convolution kernels) of size 1x5x5 which implies that its output will have size 20x12x12. 
+instantiates a convolution neural layer that takes a single channel image of size 28x28 as its input, uses 20 filters (convolution kernels) of size 1x5x5 which implies that its output will have size 20x24x24. Optionally one can specify "paddings" and "strides" used during the convolution as a couple of default parameters of the constructor.
