@@ -61,9 +61,9 @@ The following lines of code below:
 
 instantiate a neural network consisting of 6 layers, which (in terms of architecture) coincide this neural net
 
-`net = Network([ConvPoolLayer(image_shape=(mini_batch_size, 1, 28, 28),`
+         `net = Network([ConvPoolLayer(image_shape=(mini_batch_size, 1, 28, 28),`
 
-                      `filter_shape=(20, 1, 5, 5), poolsize=(2, 2), activation_fn=ReLU),`
+         `filter_shape=(20, 1, 5, 5), poolsize=(2, 2), activation_fn=ReLU),`
 
         `ConvPoolLayer(image_shape=(mini_batch_size, 20, 12, 12),` 
 
