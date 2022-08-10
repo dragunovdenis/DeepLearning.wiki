@@ -41,7 +41,7 @@ In the current implementation a "pool" layer allows one to do "min", "max" or "a
 
 ## Net
 
-A couple of lines of code below give an example of how a simple neural network can be instantiated:
+The following lines of code below:
 
 `Net net;`
 
@@ -58,3 +58,5 @@ A couple of lines of code below give an example of how a simple neural network c
  `size_in_next = net.append_layer<NLayer>(size_in_next.coord_prod(), 100, ActivationFunctionId::RELU);`
 
  `size_in_next = net.append_layer<NLayer>(size_in_next.coord_prod(), 10, ActivationFunctionId::SOFTMAX);`
+
+instantiate a neural network consisting of 6 layers, which coincide with 
