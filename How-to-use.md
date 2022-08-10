@@ -39,4 +39,15 @@ instantiates a convolution neural layer that takes a single channel image of siz
 
 In the current implementation a "pool" layer allows one to do "min", "max" or "average" pooling operation. To instantiate it, one should specify 3 parameters: 3d size of the input data (image), 2d size of the "pool" window (will be applied to each channel of the input data) and the "pool type" identifier (PoolTypeId::MAX, PoolTypeId::MIN, PoolTypeId::AVERAGE).
 
-``
+## Net
+
+A couple of lines of code below give an example of how a simple neural network can be instantiated:
+
+`auto size_in_next = in_data_size;
+ size_in_next = net.append_layer<CLayer<D>>(size_in_next, Index2d{ 5 }, run_long_test ? 20 : 5, ActivationFunctionId::RELU);
+ size_in_next = net.append_layer<PLayer<D>>(size_in_next, Index2d{ 2 }, PoolTypeId::MAX);
+ size_in_next = net.append_layer<CLayer<D>>(size_in_next, Index2d{ 5 }, run_long_test ? 40 : 10, ActivationFunctionId::RELU);
+ size_in_next = net.append_layer<PLayer<D>>(size_in_next, Index2d{ 2 }, PoolTypeId::MAX);
+ size_in_next = net.append_layer<NLayer<D>>(size_in_next.coord_prod(), 100, ActivationFunctionId::RELU, Real(-1), Real(1), true);
+ size_in_next = net.append_layer<NLayer<D>>(size_in_next.coord_prod(), out_size, ActivationFunctionId::SOFTMAX, Real(-1), Real(1), true);
+`
