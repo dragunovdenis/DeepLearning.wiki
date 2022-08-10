@@ -68,10 +68,16 @@ There is an option to serialize the neural network's architecture in a script fo
 the architecture of the network introduced above will be saved to the given text file with the following text inside:
 
 `CONV;{1, 28, 28}{5, 5};20;RELU;{0, 0, 0}{1, 1, 1}`
-`PULL;{}{2, 2};MAX`
-`CONV;{}{5, 5};40;RELU;{0, 0, 0}{1, 1, 1}`
-`PULL;{}{2, 2};MAX`
-`FULL;{}{1, 1, 100};RELU`
+
+`PULL;{20, 24, 24}{2, 2};MAX`
+
+`CONV;{20, 12, 12}{5, 5};40;RELU;{0, 0, 0}{1, 1, 1}`
+
+`PULL;{40, 8, 8}{2, 2};MAX`
+
+`FULL;{40, 4, 4}{1, 1, 100};RELU`
+
 `FULL;{}{1, 1, 10};SOFTMAX`
 
-
+As one can easily conclude, each line in the script above correspond to a layer in the net. Take for example the first line. "CONV" there refers to the layer type: "convolution"; "{1, 28, 28}" --- defines size of the input image; "{5, 5}" --- determines size of the convolution window, "20" --- represents the number of filters in the layer (i.e. the number of channels in the output image); "RELU" tells for itself and "{0, 0, 0}", "{1, 1, 1}"
+stand for the "paddings" and "strides" parameters respectively. everything is pretty much self-explanatory except probably "FULL", which is a nickname of `NLayer` (a fully connected neural layer).
