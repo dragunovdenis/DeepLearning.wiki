@@ -67,3 +67,10 @@ instantiate a neural network consisting of 6 layers, which (in terms of architec
 from [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com) (Chapter 6). 
 
 Once instantiated, the net can be trained, by calling its method `net.learn(...)` and then used for predictions by calling `net.act(...)`.
+In addition to that a trained net can be saved to disk in binary format by calling (see MsgPackUtils.h for details)
+
+`MsgPack::save_to_file(net, <path to file>);`
+
+and then loaded from disk by calling
+
+`auto net = MsgPack::load_from_file<Net>(<path to file>);`
