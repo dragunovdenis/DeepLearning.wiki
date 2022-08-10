@@ -43,7 +43,7 @@ In the current implementation a "pool" layer allows one to do "min", "max" or "a
 
 The following lines of code below:
 
-![image](https://user-images.githubusercontent.com/4552159/183988606-72a37e6d-02d2-4137-989a-089061154717.png)
+![image](https://user-images.githubusercontent.com/4552159/183988748-3ec04a9e-2ae8-4ce3-b4db-c55f25feb272.png)
 
 instantiate a neural network consisting of 6 layers, which (in terms of architecture) coincide this neural net
 
