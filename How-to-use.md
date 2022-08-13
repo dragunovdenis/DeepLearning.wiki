@@ -78,8 +78,8 @@ the architecture of the network introduced above will be saved to the given text
 
 `FULL;{}{1, 1, 10};SOFTMAX`
 
-As one can easily conclude, each line in the script above correspond to a layer in the net. Take for example the first line. "CONV" there refers to the layer type: "convolution"; "{1, 28, 28}" --- defines size of the input image; "{5, 5}" --- determines size of the convolution window, "20" --- represents the number of filters in the layer (i.e. the number of channels in the output image); "RELU" tells for itself and "{0, 0, 0}", "{1, 1, 1}"
-stand for the "paddings" and "strides" parameters respectively. everything is pretty much self-explanatory except probably "FULL", which is a nickname of `NLayer` (a fully connected neural layer).
+As one can easily conclude, each line in the script above corresponds to a layer in the net. Take for example the first line. "CONV" there refers to the layer type: "convolution"; "{1, 28, 28}" --- defines size of the input image; "{5, 5}" --- determines size of the convolution window, "20" --- represents the number of filters in the layer (i.e. the number of channels in the output image); "RELU" tells for itself and "{0, 0, 0}", "{1, 1, 1}"
+stand for the "paddings" and "strides" parameters respectively. Everything is pretty much self-explanatory except, probably, for "FULL", which is a nickname of `NLayer` (a fully connected neural layer).
 
 By calling 
 
