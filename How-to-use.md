@@ -60,7 +60,7 @@ and then loaded from disk by calling
 
 `auto net = MsgPack::load_from_file<Net>(<path to file>);`
 
-There is an option to serialize the neural network's architecture in a script format as well as to instantiate a neural net with an architecture described the given script. For example, by calling
+There is an option to serialize the neural network's architecture in a script format as well as to instantiate a neural net with an architecture described by the given script. For example, by calling
 
 `net.save_script(<path to text file>)`
 
