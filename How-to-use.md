@@ -41,14 +41,13 @@ In the current implementation a "pool" layer allows one to do "min", "max" or "a
 
 ## Net
 
-The following lines of code below:
+The following lines of code
 
 ![image](https://user-images.githubusercontent.com/4552159/183988748-3ec04a9e-2ae8-4ce3-b4db-c55f25feb272.png)
 
-instantiate a neural network consisting of 6 layers, which (in terms of architecture) is equivalent this neural net
+instantiate a neural network consisting of 6 layers, which (in terms of architecture) is equivalent to this neural net
 
 ![image](https://user-images.githubusercontent.com/4552159/183977448-2a21fbcf-4963-4ffa-ba3b-7e2bc97de9cf.png)
-
         
 from [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com) (Chapter 6). 
 
