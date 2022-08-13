@@ -7,7 +7,7 @@ _complex interactions between them. In such extraordinarily complex systems itâ€
 _difficult to establish reliable general statements. Understanding neural networks in their full_
 _generality is a problem that, like quantum foundations, tests the limits of the human mind._
 
-This project, which was mostly inspired by the book of **Michael Nielsen**, is pursuing two main goals: 
+This project, which was mostly inspired by the book by **Michael Nielsen**, is pursuing two main goals: 
 1. provide an open source C++ framework for developing and experimenting with neural network-based algorithms;
 2. as a result of achieving the first goal, develop a high performance open source C++ library of machine learning algorithms.
 
