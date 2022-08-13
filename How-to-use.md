@@ -7,7 +7,7 @@ At the moment the code base of the project is represented by a single Visual Stu
 
 All the functions, classes and methods have rather comprehensive summary sections. Most of the methods/components have dedicated test-suites in the testing project, which, besides the obvious validation/verification purposes, also provide examples of how the corresponding functionality is supposed to be invoked.
 
-The solution requires **CUDA SDK 11.7**. 
+The solution requires **CUDA SDK 11.7** (at the moment, the CUDA-accelerated part of the functionality is already implemented but requires some optimization improvements). 
 
 # How to build a neural net
 
