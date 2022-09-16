@@ -4,5 +4,5 @@ Below you can find some results of neural networks training using [MNIST](https:
  
 | Network ID  | Neurons in the input layer | Neurons in the hidden layer | Activation in hidden layer | Neurons in the output layer | Activation in output layer | Cost function | Regularization factor |
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ------------| ------------ |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |  Content Cell  |
+| FC2-1  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  0  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |   Content Cell  |
