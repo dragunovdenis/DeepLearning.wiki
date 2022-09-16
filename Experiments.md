@@ -6,14 +6,16 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 | Network ID  | Neurons in the input layer | Neurons in the hidden layer | Activation in hidden layer | Neurons in the output layer | Activation in output layer | Cost function | Regularization factor | Learning rate |
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ------------| ------------ | ------------ |
-| F-30-1  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  0  | 0.5 |
-| F-100-1  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   0  | 0.5 |
+| F-30-1  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  0.0  | 0.5 |
+| F-30-2  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  5.0  | 0.1 |
+| F-100-1  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   0.0  | 0.5 |
 
 ### Training result
 
 | Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
 | F-30-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
+| F-30-2  | 10  | 60  | 10  | 96.96  | 96.6727  |
 | F-100-1 | 10 | 60 | 10 | 98.14 | 97.9527 |
 
 ### Visual Data
