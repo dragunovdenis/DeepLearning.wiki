@@ -14,6 +14,19 @@ Training result
 | Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
 | FC2-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
-|  
-![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190655020-5937856d-610d-49c4-96eb-c47730297b75.png)
-| | | | |  |
+| | | | | |  |
+
+Visual Data
+
+<details><summary>CLICK ME</summary>
+<p>
+
+#### We can hide anything, even code!
+
+```ruby
+   puts "Hello World"
+```
+
+</p>
+</details>
+
