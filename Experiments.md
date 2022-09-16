@@ -47,6 +47,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 ![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190656684-55399d5e-da8c-43ab-993b-660236ff0bcc.png)
 
+[net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585824/net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report.txt)
+
 </p>
 </details>
 
@@ -58,6 +60,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 ![net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190668643-412f9409-a0e1-4fc8-96e8-54e6fc803447.png)
 
 ![net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190668663-6f35a9bf-46d1-4e38-9d15-aea8584d72ee.png)
+
+[net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585825/net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report.txt)
 
 </p>
 </details>
@@ -71,6 +75,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 ![net_1_script_Wed-Aug-24-15-25-04-2022_Wed-Aug-24-15-47-15-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190669985-5de16ece-e723-47ac-bb3e-f3996a3086df.png)
 
+[net_1_script_Wed-Aug-24-15-25-04-2022_Wed-Aug-24-15-47-15-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585828/net_1_script_Wed-Aug-24-15-25-04-2022_Wed-Aug-24-15-47-15-2022_report.txt)
+
 </p>
 </details>
 
@@ -82,6 +88,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 ![net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190685878-00f4f1bf-348c-4d03-bc83-e77519379203.png)
 
 ![net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190685899-f25fe8eb-5c40-4ae6-8c8f-514754ad4507.png)
+
+[net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585830/net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report.txt)
 
 </p>
 </details>
@@ -95,6 +103,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 ![net_1_script_Wed-Aug-24-20-04-25-2022_Wed-Aug-24-20-26-18-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190686539-8155f569-a34b-4e08-8180-d0ab69e3f1fe.png)
 
+[net_1_script_Wed-Aug-24-20-04-25-2022_Wed-Aug-24-20-26-18-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585831/net_1_script_Wed-Aug-24-20-04-25-2022_Wed-Aug-24-20-26-18-2022_report.txt)
+
 </p>
 </details>
 
@@ -106,6 +116,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 ![net_1_script_Wed-Aug-24-10-41-29-2022_Wed-Aug-24-11-09-17-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190686895-373b153c-cc06-4c2d-86b6-63ac03ef29b0.png)
 
 ![net_1_script_Wed-Aug-24-10-41-29-2022_Wed-Aug-24-11-09-17-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190686909-3adcd4b7-9142-46ee-9aac-b8bd4dee42aa.png)
+
+[net_1_script_Wed-Aug-24-10-41-29-2022_Wed-Aug-24-11-09-17-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585833/net_1_script_Wed-Aug-24-10-41-29-2022_Wed-Aug-24-11-09-17-2022_report.txt)
 
 </p>
 </details>
