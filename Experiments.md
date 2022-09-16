@@ -22,25 +22,37 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 <details><summary>F-30-1</summary>
 <p>
+
 ![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190656315-9196e6bf-6247-4601-ad02-e8d770e81e87.png)
+
 ![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190656413-33d763c8-890f-421b-aa41-dbb8b9104c64.png)
+
 ![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190656684-55399d5e-da8c-43ab-993b-660236ff0bcc.png)
+
 </p>
 </details>
 
 <details><summary>F-30-2</summary>
 <p>
+
 ![net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190668621-b5568be1-40f2-42bc-87d5-67473606eae9.png)
+
 ![net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190668643-412f9409-a0e1-4fc8-96e8-54e6fc803447.png)
+
 ![net_1_script_Thu-Aug-25-08-28-35-2022_Thu-Aug-25-08-50-17-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190668663-6f35a9bf-46d1-4e38-9d15-aea8584d72ee.png)
+
 </p>
 </details>
 
 
 <details><summary>F-100-1</summary>
 <p>
+
 ![net_2_script_Wed-Aug-24-14-20-50-2022_Wed-Aug-24-15-25-04-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190666014-be7d773b-27a0-4312-80f2-bc0a11806fec.png)
+
 ![net_2_script_Wed-Aug-24-14-20-50-2022_Wed-Aug-24-15-25-04-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190666068-6f59bc77-5841-4a23-8378-5cef0c159cdd.png)
+
 ![net_2_script_Wed-Aug-24-14-20-50-2022_Wed-Aug-24-15-25-04-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190666101-642e10cd-f700-453e-aec3-acace6dabb4c.png)
+
 </p>
 </details>
