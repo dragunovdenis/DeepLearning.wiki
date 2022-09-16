@@ -15,6 +15,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | F-100-1  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   0.0  | 0.5 |
 | F-100-2  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   5.0  | 0.1 |
 | F-100-3  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   5.0  | 0.5 |
+| F-100-4  | 784  | 100  | SIGMOID | 10  | SIGMOID  | SQUARED_ERROR |   0.0  | 3.0 |
 
 ### Training result
 
@@ -29,6 +30,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | F-100-1 | 10 | 60 | 10 | 98.14 | 97.9527 |
 | F-100-2 | 10 | 60 | 10 | 98.19 | 98.0027 |
 | F-100-3 | 10 | 60 | 10 | 98.04 | 97.8273 |
+| F-100-4 | 10 | 60 | 10 | 98.11 | 97.842 |
 
 ### Visual Data
 
@@ -139,5 +141,18 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 </p>
 </details>
+
+<details><summary>F-100-4</summary>
+<p>
+
+![net_2_script_Wed-Aug-24-09-37-21-2022_Wed-Aug-24-10-41-28-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190688154-0bed845e-8f7b-48be-a9fb-b310f5c0a79f.png)
+
+![net_2_script_Wed-Aug-24-09-37-21-2022_Wed-Aug-24-10-41-28-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190688177-ae19bd13-596e-43f5-b48e-97159763aace.png)
+
+![net_2_script_Wed-Aug-24-09-37-21-2022_Wed-Aug-24-10-41-28-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190688193-acf1c078-ea87-4c40-8ebd-f996944cbe43.png)
+
+</p>
+</details>
+
 
 
