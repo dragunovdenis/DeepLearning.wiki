@@ -21,11 +21,9 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 ### Training result
 
-| Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | Raw data | 
-| ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ----------- |
+| Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
+| ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
 | F-30-1  | 10  | 60  | 10  | 96.44  | 95.8927  | 
-[net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9585815/net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report.txt)
- |
 | F-30-2  | 10  | 60  | 10  | 96.96  | 96.6727  |
 | F-30-3  | 10  | 60  | 10  | 96.77  | 96.2227  |
 | F-30-4  | 10  | 60  | 10  | 96.29  | 95.916  |
