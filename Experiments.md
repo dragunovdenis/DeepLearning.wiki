@@ -10,5 +10,5 @@ Network description
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |   Content Cell  |
 
 Training result
-| Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | |------------- | ------------- | --------- | ------------ | ----------- | ------------ |
+| Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | | ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
 | FC2-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
