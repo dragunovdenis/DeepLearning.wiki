@@ -6,19 +6,19 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 | Network ID  | Neurons in the input layer | Neurons in the hidden layer | Activation in hidden layer | Neurons in the output layer | Activation in output layer | Cost function | Regularization factor | Learning rate |
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ------------| ------------ | ------------ |
-| FC2-1  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  0  | 0.5 |
-| FC2-2  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   0  | 0.5 |
+| F-30-1  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  0  | 0.5 |
+| F-100-1  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   0  | 0.5 |
 
 ### Training result
 
 | Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
-| FC2-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
-| FC2-2 | 10 | 60 | 10 | 98.14 | 97.9527 |
+| F-30-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
+| F-100-1 | 10 | 60 | 10 | 98.14 | 97.9527 |
 
 ### Visual Data
 
-<details><summary>FC2-1</summary>
+<details><summary>F-30-1</summary>
 <p>
 
 ![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190656315-9196e6bf-6247-4601-ad02-e8d770e81e87.png)
@@ -28,7 +28,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 </p>
 </details>
-<details><summary>FC2-2</summary>
+<details><summary>F-100-1</summary>
 <p>
 
 ![net_2_script_Wed-Aug-24-14-20-50-2022_Wed-Aug-24-15-25-04-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190666014-be7d773b-27a0-4312-80f2-bc0a11806fec.png)
