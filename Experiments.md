@@ -9,6 +9,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | F-30-1  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  0.0  | 0.5 |
 | F-30-2  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  5.0  | 0.1 |
 | F-30-3  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | CROSS ENTROPY  |  5.0  | 0.5 |
+| F-30-4  | 784  | 30  | SIGMOID  | 10  | SIGMOID  | SQUARED_ERROR  |  0.0  | 3.0 |
 | F-100-1  | 784  | 100  | SIGMOID | 10  | SIGMOID  | CROSS ENTROPY |   0.0  | 0.5 |
 
 ### Training result
@@ -18,6 +19,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | F-30-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
 | F-30-2  | 10  | 60  | 10  | 96.96  | 96.6727  |
 | F-30-3  | 10  | 60  | 10  | 96.77  | 96.2227  |
+| F-30-4  | 10  | 60  | 10  | 96.29  | 95.916  |
 | F-100-1 | 10 | 60 | 10 | 98.14 | 97.9527 |
 
 ### Visual Data
@@ -54,6 +56,18 @@ Below you can find some results of neural networks training using [MNIST](https:
 ![net_1_script_Wed-Aug-24-15-25-04-2022_Wed-Aug-24-15-47-15-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190669958-d2c218dd-c9ad-4964-a081-376058fbf8dc.png)
 
 ![net_1_script_Wed-Aug-24-15-25-04-2022_Wed-Aug-24-15-47-15-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190669985-5de16ece-e723-47ac-bb3e-f3996a3086df.png)
+
+</p>
+</details>
+
+<details><summary>F-30-4</summary>
+<p>
+
+![net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190685853-4344b7a8-9b07-4d3f-aeee-06c7c4fcbe2f.png)
+
+![net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190685878-00f4f1bf-348c-4d03-bc83-e77519379203.png)
+
+![net_1_script_Wed-Aug-24-09-15-04-2022_Wed-Aug-24-09-37-20-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190685899-f25fe8eb-5c40-4ae6-8c8f-514754ad4507.png)
 
 </p>
 </details>
