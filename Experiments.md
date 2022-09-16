@@ -20,10 +20,8 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 <details><summary>FC2-1</summary>
 <p>
-![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190656144-93e57fdf-a9cc-4256-9018-14fbfe515607.png)
-![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190656158-5a
-![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190656174-38a5627b-0016-4113-b020-38c5128dd153.png)
-6da9d8-d13b-497b-99f2-5e8f4509e732.png)
+
+![net_1_script_Wed-Aug-24-13-58-35-2022_Wed-Aug-24-14-20-50-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190656315-9196e6bf-6247-4601-ad02-e8d770e81e87.png)
 
 
 </p>
