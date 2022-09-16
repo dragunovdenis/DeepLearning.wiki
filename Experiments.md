@@ -14,7 +14,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
 | FC2-1  | 10  | 60  | 10  | 96.44  | 95.8927  |
-| FC2-2 | 10 | 60 | 10 | 98.14 | 0.979527 |
+| FC2-2 | 10 | 60 | 10 | 98.14 | 97.9527 |
 
 ### Visual Data
 
