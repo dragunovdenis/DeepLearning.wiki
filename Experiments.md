@@ -211,5 +211,6 @@ Below you can find some results of neural networks training using [MNIST](https:
 
 ### Network description
 
-| Network ID  | Neurons in the input layer | Conv. Layer 1, filter dim/out dim/activation | Pool Layer 1, window size/type | Conv. Layer 2, filter dim/out dim/activation | Pool Layer 2, window size/type | Full Layer 1, out dim/activation | Full Layer 2, out dim/activation | Regularization factor | Learning rate |
+| Network ID  | Neurons in the input layer | Conv. Layer 1, filter dim/out dim/activation | Pool Layer 1, window size/out dim/type | Conv. Layer 2, filter dim/out dim/activation | Pool Layer 2, window size/out dim/type | Full Layer 1, out dim/activation | Full Layer 2, out dim/activation | Regularization factor | Learning rate |
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ------------| ------------ | ------------ | -------------- |
+| C-1 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/MAX | 20x5x5/40x8x8/RELU | 2x2/40x4x4/MAX | 100/RELU | 10/SOFTMAX | 1.0 | 0.03 |
