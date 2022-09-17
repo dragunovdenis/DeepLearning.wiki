@@ -214,3 +214,26 @@ Below you can find some results of neural networks training using [MNIST](https:
 | Network ID  | Neurons in the input layer | Conv. Layer 1, filter dim/out dim/activation | Pool Layer 1, window size/out dim/type | Conv. Layer 2, filter dim/out dim/activation | Pool Layer 2, window size/out dim/type | Full Layer 1, out dim/activation | Full Layer 2, out dim/activation | Regularization factor | Learning rate |
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ------------| ------------ | ------------ | -------------- |
 | C-1 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/MAX | 20x5x5/40x8x8/RELU | 2x2/40x4x4/MAX | 100/RELU | 10/SOFTMAX | 1.0 | 0.03 |
+
+
+### Training result
+
+| Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
+| ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
+| C-1  | 10  | 60  | 10  | 99.3  | 99.0493  | 
+
+
+
+<details><summary>C-1</summary>
+<p>
+
+![net_script_Sun-Aug-28-08-29-35-2022_Sun-Aug-28-19-32-35-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190844574-7f1c1c20-5b87-4a34-af5c-5d928b0c7901.png)
+
+![net_script_Sun-Aug-28-08-29-35-2022_Sun-Aug-28-19-32-35-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190844582-9320fe29-840a-4839-9d72-0c9ea0a5b8cb.png)
+
+[net_script_Sun-Aug-28-08-29-35-2022_Sun-Aug-28-19-32-35-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9591131/net_script_Sun-Aug-28-08-29-35-2022_Sun-Aug-28-19-32-35-2022_report.txt)
+
+
+</p>
+</details>
+
