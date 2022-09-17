@@ -217,6 +217,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | C-2 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/MAX | 20x5x5/40x8x8/RELU | 2x2/40x4x4/MAX | 100/RELU | 10/SOFTMAX | 0.1 | 0.03 |
 | C-3 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/MIN | 20x5x5/40x8x8/RELU | 2x2/40x4x4/MIN | 100/SIGMOID | 10/SIGMOID | 0.1 | 0.03 |
 | C-4 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/AVERAGE | 20x5x5/40x8x8/RELU | 2x2/40x4x4/AVERAGE | 100/SIGMOID | 10/SIGMOID | 0.1 | 0.03 |
+| C-5 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/MAX | 20x5x5/40x8x8/RELU | 2x2/40x4x4/MAX | 100/SIGMOID | 10/SIGMOID | 0.1 | 0.03 |
 
 
 ### Training result
@@ -227,6 +228,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | C-2  | 10  | 60  | 10  | 99.28  | 98.9587  | 
 | C-3  | 10  | 60  | 10  | 99.02  | 98.84  | 
 | C-4  | 10  | 60  | 10  | 99.25  | 99.117  | 
+| C-5  | 10  | 60  | 10  | 99.3  | 99.197  | 
 
 
 <details><summary>C-1</summary>
@@ -277,6 +279,20 @@ Below you can find some results of neural networks training using [MNIST](https:
 ![net_script_Thu-Sep-8-14-39-17-2022_Fri-Sep-9-09-02-31-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190844913-50da1cd5-49fd-4782-b071-d953b373f00d.png)
 
 [net_script_Thu-Sep-8-14-39-17-2022_Fri-Sep-9-09-02-31-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9591150/net_script_Thu-Sep-8-14-39-17-2022_Fri-Sep-9-09-02-31-2022_report.txt)
+
+</p>
+</details>
+
+<details><summary>C-5</summary>
+<p>
+
+![net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190845025-30a34f0e-7997-4544-874f-54df84233d90.png)
+
+![net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190845030-d65c3a05-54ab-459c-915c-c99e0b0c5a34.png)
+
+![net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190845032-5ff1f387-6521-43d9-9e37-13bc2ef7e264.png)
+
+[net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9591158/net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report.txt)
 
 </p>
 </details>
