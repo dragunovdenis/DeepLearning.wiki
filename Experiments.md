@@ -222,7 +222,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 | Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
 | ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
 | C-1  | 10  | 60  | 10  | 99.3  | 99.0493  | 
-| C-1  | 10  | 60  | 10  | 99.28  | 98.9587  | 
+| C-2  | 10  | 60  | 10  | 99.28  | 98.9587  | 
 
 
 <details><summary>C-1</summary>
