@@ -336,7 +336,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 </details>
 
 
-<details><summary>CT-1</summary>
+<details><summary>CT-2</summary>
 <p>
 
 ![net_script_Wed-Sep-14-08-49-36-2022_Fri-Sep-16-10-55-38-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190845258-0ad58d63-bebd-45fe-a388-4647d231bc61.png)
