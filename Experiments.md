@@ -207,7 +207,7 @@ Below you can find some results of neural networks training using [MNIST](https:
 </p>
 </details>
 
-## 2 Layer Neural Networks (no transformations)
+## 6 Layer Neural Networks (no transformations)
 
 ### Network description
 
@@ -293,6 +293,41 @@ Below you can find some results of neural networks training using [MNIST](https:
 ![net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190845032-5ff1f387-6521-43d9-9e37-13bc2ef7e264.png)
 
 [net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9591158/net_script_Thu-Sep-8-07-31-05-2022_Thu-Sep-8-14-04-40-2022_report.txt)
+
+</p>
+</details>
+
+## 6 Layer Neural Networks (with transformations)
+
+### Network description
+
+| Network ID  | Neurons in the input layer | Conv. Layer 1, filter dim/out dim/activation | Pool Layer 1, window size/out dim/type | Conv. Layer 2, filter dim/out dim/activation | Pool Layer 2, window size/out dim/type | Full Layer 1, out dim/activation | Full Layer 2, out dim/activation | Regularization factor | Learning rate |
+| ------------- | ------------- | --------- | ------------ | ----------- | ------------ | ------------| ------------ | ------------ | -------------- |
+| CT-1 | 28x28 | 1x5x5/20x24x24/RELU | 2x2/20x12x12/MAX | 20x5x5/40x8x8/RELU | 2x2/40x4x4/MAX | 100/SIGMOID | 10/SIGMOID | 1.0 | 0.03 |
+
+### Transformation
+| Network ID  | Transform 1, rot./trans. | Transform 2, rot./trans. | Transform 3, rot./trans. | Transform 4, rot./trans. | 
+| ------------- | ------------- | --------- | ------------ | ----------- |
+| CT-1  | 0.0/(1.0, 1.0)  | 0.0/(1.0, -1.0)  | 0.0/(-1.0, -1.0)  | 0.0/(-1.0, 1.0)  | 
+
+
+### Training result
+
+| Network ID  | Mini-batch size | Epochs | Iterations | Max Success Rate On Test Set, % (during all iterations) | Max Average Success Rate on Test Set, % | 
+| ------------- | ------------- | --------- | ------------ | ----------- | ------------ |
+| CT-1  | 10  | 60  | 10  | 99.58  | 99.494  | 
+
+
+<details><summary>C-5</summary>
+<p>
+
+![net_script_Fri-Sep-9-19-50-49-2022_Mon-Sep-12-08-56-32-2022_report Cost function value](https://user-images.githubusercontent.com/4552159/190845174-a114078b-dd05-4a91-aa19-0c1f756b54c8.png)
+
+![net_script_Fri-Sep-9-19-50-49-2022_Mon-Sep-12-08-56-32-2022_report Success rate on the test data set](https://user-images.githubusercontent.com/4552159/190845176-b0f1ab3a-a76a-44d6-ad5a-dbee51f6396a.png)
+
+![net_script_Fri-Sep-9-19-50-49-2022_Mon-Sep-12-08-56-32-2022_report Success rate on the training data set](https://user-images.githubusercontent.com/4552159/190845179-cc510da7-8372-4b03-bb43-8c815daaf822.png)
+
+[net_script_Fri-Sep-9-19-50-49-2022_Mon-Sep-12-08-56-32-2022_report.txt](https://github.com/dragunovdenis/DeepLearning/files/9591165/net_script_Fri-Sep-9-19-50-49-2022_Mon-Sep-12-08-56-32-2022_report.txt)
 
 </p>
 </details>
